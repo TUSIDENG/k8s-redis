@@ -8,3 +8,7 @@ This project provides a complete guide to building a Kubernetes cluster from scr
 - k3s Redis cluster setup: Not started
 - k8s Redis cluster setup: Not started
 
+## References
+
+- [图解Redis，了解Redis基础概念](https://xiaolincoding.com/redis/)
+- [Redis Cluster Setup Guide](https://redis.io/docs/latest/operate/kubernetes/deployment/quick-start/)
